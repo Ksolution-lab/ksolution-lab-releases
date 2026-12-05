@@ -1,6 +1,6 @@
 # K Solution · Versionet
 
-Kjo depo përmban **vetëm instaluesit** e K Solution dhe të K Solution Arka (jo kodin burimor).
+Kjo depo përmban **vetëm instaluesit** e K Solution dhe të K Solution Arka.
 Programet e instaluara te klientët kontrollojnë vetë këtu për version të ri dhe tregojnë butonin **"Përditëso tani"**.
 
 - **Shkarkimi i fundit:** [Releases → Latest](../../releases/latest)
